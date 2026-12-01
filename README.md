@@ -1,9 +1,10 @@
+Phosphate
 1. Overview
 Phosphate is an open, security-hardened launcher designed to run
 legacy block-building clients safely without modifying binaries
 or distributing proprietary assets.
 
-2. Quick Start Guide
+3. Quick Start Guide
 Step 1: Add a Client 
   - Run Phosphate.exe once to automatically generate the required folders.
   - Create a subfolder inside the 'Clients/' directory (e.g., Clients/2010L/).
@@ -43,4 +44,4 @@ Step 4: Add Maps & Local Catalog Items
 Phosphate does not include or distribute any copyrighted game binaries,
 maps, or assets. Users are responsible for providing their own legally
 obtained client files.
-====================================================================
+
